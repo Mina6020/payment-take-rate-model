@@ -1,5 +1,14 @@
 # Payment take rate model
 
+## Visual analysis
+
+![Scenario analysis](scenario-chart.svg)
+
+Fictional volume and basis point assumptions in analysis.py.
+
+[Calculation code](analysis.py)
+
+
 Explore a hypothetical processor's net revenue as volume and pricing change.
 
 ## Run
