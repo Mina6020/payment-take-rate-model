@@ -19,3 +19,13 @@ Net revenue equals volume times basis points divided by 10,000. At $1bn and 10 b
 
 ## Limits
 Inputs are fictional. Processing costs, losses and adjacent product revenue are excluded. [Stripe's public update](https://stripe.com/newsroom/news/stripe-2025-update) provides context on volume only.
+
+## Research interpretation
+
+**Working view.** Volume growth can be outweighed by lower net pricing.
+
+**Evidence and calculation.** Moving from 1bn at 10 basis points to 1.2bn at 7 basis points reduces net revenue from 1m to 0.84m despite 20% volume growth.
+
+**Counterargument.** The model omits processing costs and adjacent product revenue, so net revenue is not profit.
+
+**Decision and monitoring.** Track realized take rate and contribution margin by merchant cohort before attributing growth to volume.
